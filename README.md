@@ -4,9 +4,7 @@
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B.svg)](https://streamlit.io/)
 
-An end-to-end Natural Language Processing (NLP) application that transforms study material PDFs into grounded assessments—supporting **Multiple-Choice Questions (with distractors)**, **Fill-in-the-Blank**, and **Short-Answer** items—paired with automated semantic rubric grading and educator export tools.
-
-Developed as the Final Project for **COMP6885001 – Natural Language Processing** at **Bina Nusantara University (BINUS University)**.
+An end-to-end Natural Language Processing (NLP) application that transforms study material PDFs into grounded assessments supporting **Multiple-Choice Questions (with distractors)**, **Fill-in-the-Blank**, and **Short-Answer** items paired with automated semantic rubric grading and educator export tools.
 
 ---
 
