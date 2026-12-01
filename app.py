@@ -18,14 +18,16 @@ from docx import Document
 
 def build_docx(quiz):
     doc = Document()
-    doc.add_heading("Generated Quiz & Answer Key", level=1)
+    doc.add_heading("Generated Quiz & Educator Answer Key", level=1)
     for i, item in enumerate(quiz, 1):
         doc.add_paragraph(f"Q{i} [{item['type']}]: {item['question']}", style="List Number")
         if item["options"]:
             for opt in item["options"]:
                 doc.add_paragraph(f"   • {opt}")
         ans_p = doc.add_paragraph()
-        ans_p.add_run(f"Answer: {item['answer']}").bold = True
+        ans_p.add_run(f"Grounded Answer: {item['answer']}").bold = True
+        ctx_p = doc.add_paragraph()
+        ctx_p.add_run(f"Source Context: {item['context']}").italic = True
     bio = io.BytesIO()
     doc.save(bio)
     return bio.getvalue()
@@ -55,6 +57,7 @@ else:
     if not quiz:
         st.warning("Could not extract enough clean prose sentences from this PDF. Try a lecture PDF with paragraph explanations.")
     elif mode == "Educator Answer Key & Export":
+        st.subheader(f"Generated Question Bank ({len(quiz)} items)")
         col1, col2 = st.columns(2)
         with col1:
             st.download_button(
@@ -72,6 +75,14 @@ else:
                 mime="application/json",
                 use_container_width=True,
             )
+
+        for i, item in enumerate(quiz, 1):
+            with st.container(border=True):
+                st.markdown(f"**Q{i} [{item['type']}]:** {item['question']}")
+                if item["options"]:
+                    st.write("**Options:**", item["options"])
+                st.success(f"**Grounded Answer:** {item['answer']}")
+                st.caption(f"Source Context: {item['context']}")
     else:
         st.subheader("Interactive Quiz")
         submitted = st.session_state.get("submitted", False)
