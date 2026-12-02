@@ -1,0 +1,127 @@
+{
+  "num_samples": 15,
+  "MAE": 0.3333,
+  "QWK": 0.9321,
+  "samples": [
+    {
+      "reference": "Eloquent ORM",
+      "learner_answer": "Eloquent ORM",
+      "human_score": 5,
+      "predicted_score": 5,
+      "similarity": 1.0,
+      "concept_overlap": 1.0
+    },
+    {
+      "reference": "HTTP POST requests",
+      "learner_answer": "POST requests sent over HTTP",
+      "human_score": 5,
+      "predicted_score": 5,
+      "similarity": 0.904,
+      "concept_overlap": 1.0
+    },
+    {
+      "reference": "database migration",
+      "learner_answer": "running a database migration",
+      "human_score": 5,
+      "predicted_score": 5,
+      "similarity": 0.923,
+      "concept_overlap": 1.0
+    },
+    {
+      "reference": "CSRF token protection",
+      "learner_answer": "protecting forms with a CSRF token",
+      "human_score": 5,
+      "predicted_score": 4,
+      "similarity": 0.813,
+      "concept_overlap": 0.667
+    },
+    {
+      "reference": "middleware authentication",
+      "learner_answer": "checking user login via middleware",
+      "human_score": 4,
+      "predicted_score": 3,
+      "similarity": 0.779,
+      "concept_overlap": 0.5
+    },
+    {
+      "reference": "relational database schema",
+      "learner_answer": "the structure of tables in a relational database",
+      "human_score": 4,
+      "predicted_score": 4,
+      "similarity": 0.78,
+      "concept_overlap": 0.667
+    },
+    {
+      "reference": "blade template engine",
+      "learner_answer": "Laravel's templating engine for views",
+      "human_score": 4,
+      "predicted_score": 2,
+      "similarity": 0.527,
+      "concept_overlap": 0.333
+    },
+    {
+      "reference": "dependency injection",
+      "learner_answer": "passing dependencies into a class constructor",
+      "human_score": 3,
+      "predicted_score": 3,
+      "similarity": 0.58,
+      "concept_overlap": 0.5
+    },
+    {
+      "reference": "RESTful API routing",
+      "learner_answer": "defining routes for an API",
+      "human_score": 3,
+      "predicted_score": 3,
+      "similarity": 0.752,
+      "concept_overlap": 0.333
+    },
+    {
+      "reference": "session storage",
+      "learner_answer": "storing temporary data",
+      "human_score": 2,
+      "predicted_score": 2,
+      "similarity": 0.588,
+      "concept_overlap": 0.0
+    },
+    {
+      "reference": "query builder",
+      "learner_answer": "writing SQL",
+      "human_score": 2,
+      "predicted_score": 2,
+      "similarity": 0.53,
+      "concept_overlap": 0.0
+    },
+    {
+      "reference": "composer package manager",
+      "learner_answer": "a JavaScript library",
+      "human_score": 1,
+      "predicted_score": 0,
+      "similarity": 0.127,
+      "concept_overlap": 0.0
+    },
+    {
+      "reference": "artisan command line",
+      "learner_answer": "a frontend CSS framework",
+      "human_score": 0,
+      "predicted_score": 0,
+      "similarity": 0.057,
+      "concept_overlap": 0.0
+    },
+    {
+      "reference": "MVC architecture",
+      "learner_answer": "completely unrelated answer",
+      "human_score": 0,
+      "predicted_score": 0,
+      "similarity": 0.13,
+      "concept_overlap": 0.0
+    },
+    {
+      "reference": "service container",
+      "learner_answer": "",
+      "human_score": 0,
+      "predicted_score": 0,
+      "similarity": 0.0,
+      "concept_overlap": 0.0
+    }
+  ]
+}
